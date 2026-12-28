@@ -1,6 +1,7 @@
 # 👋
 No longer a student and therefore the schizo vibing of last 2yrs no longer has any meaningful educational roi.
 hire me tho :)
+
 Early-career software engineer based in Santa Monica, strongest in Go, with experience across backend services, TypeScript/React applications, AI-assisted delivery, developer tooling, and open-source integrations. I also have a background in technical product/program work and physical-product commercialization. Some ecosystem projects use Rust and other languages through agent-assisted development; repository implementation language should not be read as my personal fluency.
 
 [![GitHub Downloads (all assets, all releases)](https://img.shields.io/github/downloads/KooshaPari/KooshaPari/total)](https://github.com/KooshaPari/KooshaPari/releases)
